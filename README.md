@@ -1,5 +1,7 @@
 
-# Upwards - MCU Firmware
+# Upward - MCU Firmware
+
+![Upward gameplay](Upward-game.gif)
 
 This repository contains the firmware for the Upwards game created for [TDT4295 - Computer Design Project](https://www.ntnu.edu/studies/courses/TDT4295/2025) course
 at Norwegian University of Science and Technology (NTNU).
@@ -7,6 +9,10 @@ at Norwegian University of Science and Technology (NTNU).
 The firmware is designed to run on a microcontroller unit (MCU) and is responsible for handling game logic, user input, and display output.
 
 The code supports running on a STM32U595 microcontroller or on a local simulator for development and testing purposes.
+
+![Upward PCB](Upward-board.jpg)
+
+Check the [Documentation folder](./Documentation) for a more in-depth explanation of the project.
 
 ## Code Structure
 
